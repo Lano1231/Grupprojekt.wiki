@@ -3,7 +3,7 @@
 * Alternativa färger och storlek - Sprint 1
 * Inloggnings flik - Sprint 1
 
-* Betalning/checkout sida - sprint 2
+* Betalning/checkout sida - Sprint 2
 * Beställnings historik - Sprint 2
 * Chatsupport embed på start sidan - Sprint 2
 * Önskelista - Sprint 2
