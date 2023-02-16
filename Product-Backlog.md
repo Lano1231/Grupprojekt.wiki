@@ -9,7 +9,7 @@ _________________________________
 * Olika kategorier för olika kläder - Sprint 1 (#B)
 1.  Bland annat t shirt / byxor / tröjor osv
 2.  Alternativa färger och storlek (göra detta för både den manliga och kvinliga "sidan")
-3. Bilder och rubriker för alla plagg (flexbox?)
+3.  Bilder och rubriker för alla plagg (flexbox?)
 
 _________________________________
 
@@ -18,6 +18,7 @@ _________________________________
 2. funktionalitet
 3. (loggas i console log kanske (?) )
 4. Informationen sparas / kommer som rekommenderad i textboxen
+5. Kunna skapa ett konto med google konto, facebook osv
 
 
 _________________________________
