@@ -1,5 +1,6 @@
 * Landnings sida delat på två kategorier (man och kvinna) - Sprint 1
-
+1. design
+2. funktionalitet (bland annat knappar osv)
 _________________________________
 
 * Olika kategorier för olika kläder - Sprint 1
