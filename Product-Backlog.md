@@ -12,9 +12,9 @@
 -
 
 * Inloggnings flik - Sprint 1
--
--
--
+- design
+- funktionalitet
+- (loggas i console log kanske (?) )
 
 * Betalning/checkout sida - Sprint 2
 * Beställnings historik - Sprint 2
