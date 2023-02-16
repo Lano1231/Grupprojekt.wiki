@@ -16,6 +16,7 @@ _________________________________
 1. design
 2. funktionalitet
 3. (loggas i console log kanske (?) )
+4. Informationen sparas / kommer som rekommenderad i textboxen
 
 
 _________________________________
