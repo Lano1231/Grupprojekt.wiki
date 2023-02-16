@@ -2,11 +2,13 @@
 1. design (inspiration från asos)
 2. funktionalitet (bland annat knappar osv)
 3. Navbar (Logo, herr, dam, logga in knappar)
+4. Egen uppdelat bit för kvinnor respektive män på navbar och även olika plagg inom dessa delar
 _________________________________
 
 * Olika kategorier för olika kläder - Sprint 1 (#B)
 1.  Bland annat t shirt / byxor / tröjor osv
 2.  Alternativa färger och storlek (göra detta för både den manliga och kvinliga "sidan")
+3. Bilder och rubriker för alla plagg (flexbox?)
 
 _________________________________
 
