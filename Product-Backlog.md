@@ -1,5 +1,5 @@
 * Landnings sida delat på två kategorier (man och kvinna) - Sprint 1 (#A)
-1. design
+1. design (inspiration från asos)
 2. funktionalitet (bland annat knappar osv)
 3. Navbar
 _________________________________
