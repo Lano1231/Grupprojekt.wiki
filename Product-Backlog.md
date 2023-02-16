@@ -1,9 +1,9 @@
-* Landnings sida delat på två kategorier (man och kvinna)
-* Olika kategorier för kläder
-* Alternativa färger och storlek
-* Betalning/checkout sida
-* Beställnings historik 
-* Inloggnings flik
-* Chatsupport embed på start sidan
-* Önskelista
-* 
+* Landnings sida delat på två kategorier (man och kvinna) - Sprint 1
+* Olika kategorier för kläder - Sprint 1
+* Alternativa färger och storlek - Sprint 1
+* Inloggnings flik - Sprint 1
+
+* Betalning/checkout sida - sprint 2
+* Beställnings historik - Sprint 2
+* Chatsupport embed på start sidan - Sprint 2
+* Önskelista - Sprint 2
