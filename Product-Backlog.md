@@ -1,5 +1,5 @@
 * Landnings sida delat på två kategorier (man och kvinna) - Sprint 1
-- 
+
 
 * Olika kategorier för olika kläder - Sprint 1
 1.  Bland annat t shirt / byxor / tröjor osv
