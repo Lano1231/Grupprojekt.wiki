@@ -7,7 +7,7 @@
 _________________________________
 
 * Olika kategorier för olika kläder - Sprint 1 (#B)
-1.  Bland annat t shirt / byxor / tröjor osv
+1.  Bland annat t shirt / byxor / tröjor osv (göra detta för både den manliga och kvinliga "sidan")
 2.  Alternativa färger och storlek (göra detta för både den manliga och kvinliga "sidan")
 3.  Bilder och rubriker för alla plagg (flexbox?)
 
