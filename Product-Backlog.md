@@ -24,7 +24,18 @@ _________________________________
 
 
 _________________________________
-* Betalning/checkout sida - Sprint 2
+* Betalning/checkout sida - Sprint 2 och Önskelista - Sprint 2
+1. design
+2. funktionalitet
+3. informationen ska sparas och följa med från "lägg till varukorg" till önskelistan 
+4. responsivitet 
+5. finishing touches / bug fixes
+6. user friendly?
 * Beställnings historik - Sprint 2
+- Ej gjort
 * Chatsupport embed på start sidan - Sprint 2
-* Önskelista - Sprint 2
+- Ej gjort
+
+
+
+
